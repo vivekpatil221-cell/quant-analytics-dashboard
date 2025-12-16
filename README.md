@@ -1,5 +1,6 @@
 Real-Time Quant Analytics Dashboard
 
+Overview
 A real-time research-oriented analytics platform designed for statistical arbitrage, market microstructure analysis, and liquidity-aware signal diagnostics using live crypto futures data.
 
 This application integrates live market ingestion, time-series resampling, quantitative analytics, and an interactive dashboard for exploratory trading research.
@@ -134,53 +135,28 @@ Avoid false signals during thin trading conditions
 
 ## Alerts
 Z-Score Alerts:
-
 The dashboard supports threshold-based Z-score alerts to highlight statistically extreme deviations in the spread.
-
 Users can configure a Z-score threshold (e.g. ±2.0)
-
 Alerts trigger when the live Z-score crosses the threshold
-
-Designed for:
-
-Mean-reversion signal validation
-
-Monitoring spread dislocations in real time
-
-Z-score alerts are computed using:
-
-Live tick prices for responsiveness
-
-Bar-based rolling statistics for stability
-
+Designed for:Mean-reversion signal validation
+             Monitoring spread dislocations in real time
+             Z-score alerts are computed using:
+             Live tick prices for responsiveness
+             Bar-based rolling statistics for stability
 This hybrid approach balances low-latency monitoring with robust statistical grounding.
 
 Liquidity Alerts:
-
 Liquidity diagnostics are integrated to prevent signal generation in low-quality market conditions.
-
-The system monitors:
-
-Bar Volume (sum of traded quantity)
-
-Trade Count (number of executions per bar)
-
-Users can define minimum liquidity thresholds:
-
-Minimum volume per bar
-
-Minimum trade count per bar
-
+The system monitors:Bar Volume (sum of traded quantity)
+                    Trade Count (number of executions per bar)
+                    Users can define minimum liquidity thresholds:
+                    Minimum volume per bar
+                    Minimum trade count per bar
 If liquidity conditions fall below thresholds:
-
 Visual warnings are shown on the dashboard
-
 Signals are flagged as unreliable
-
 This helps traders:
-
 Avoid false signals during thin or illiquid markets
-
 Maintain execution realism for statistical strategies
 
 ## Data Export
