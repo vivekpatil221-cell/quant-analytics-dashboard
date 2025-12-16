@@ -1,0 +1,8 @@
+streamlit
+websockets
+asyncio
+pandas
+numpy
+statsmodels
+plotly
+sqlalchemy
